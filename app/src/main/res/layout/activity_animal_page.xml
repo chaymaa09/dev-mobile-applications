@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg"
+    android:foregroundTint="#230202"
+    tools:context=".AnimalPage">
+
+    <TextView
+        android:id="@+id/description"
+        android:layout_width="367dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="52dp"
+        android:background="#F5FFF0"
+        android:ellipsize="none"
+        android:fontFamily="casual"
+        android:gravity="center"
+        android:isScrollContainer="false"
+        android:padding="12dp"
+        android:shadowColor="#BDBCBC"
+        android:singleLine="false"
+        android:text="descriptiondescript"
+        android:textColor="#2E1A00"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/video_container" />
+
+
+    <TextView
+        android:id="@+id/animal_name"
+        android:layout_width="253dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="92dp"
+        android:layout_marginEnd="76dp"
+        android:fontFamily="casual"
+        android:lineSpacingExtra="14sp"
+        android:textAlignment="center"
+        android:textAllCaps="false"
+        android:textColor="#335025"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btn_back"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="28dp"
+        android:background="?attr/homeAsUpIndicator"
+        android:backgroundTint="#335025"
+        android:drawableTint="#DE3737"
+        android:foregroundTint="#A83232"
+        android:textColor="#1D1919"
+        app:iconTint="#000000"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:rippleColor="#E29B9B" />
+
+    <FrameLayout
+        android:id="@+id/video_container"
+        android:layout_width="373dp"
+        android:layout_height="234dp"
+        android:layout_marginTop="100dp"
+        android:layout_marginEnd="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/animal_name">
+
+        <VideoView
+            android:id="@+id/videoView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <ImageView
+            android:id="@+id/thumbnail"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="0dp"
+            android:layout_marginEnd="0dp"
+            android:background="#000000"
+            android:scaleType="fitCenter"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/animal_name" />
+
+        <Button
+            android:id="@+id/btn_play"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_gravity="center"
+            android:backgroundTint="#BEC5B3"
+            android:padding="32dp"
+            app:cornerRadius="40dp"
+            app:icon="@drawable/play"
+            app:iconPadding="0dp"
+            app:iconTint="#3A2C2C" />
+
+    </FrameLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
