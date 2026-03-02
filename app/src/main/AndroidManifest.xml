@@ -12,6 +12,36 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Atelier2">
         <activity
+            android:name=".CrudMenu"
+            android:exported="false" />
+        <activity
+            android:name=".RecyclerCardView"
+            android:exported="false" />
+        <activity
+            android:name=".RecyclerGridActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RecyclerListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".App_ListGridSpinner"
+            android:exported="false" />
+        <activity
+            android:name=".CityCardView"
+            android:exported="false" />
+        <activity
+            android:name=".GridActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AnimalsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".card_view"
+            android:exported="false" />
+        <activity
             android:name=".AnimalPage"
             android:exported="false" />
         <activity
@@ -21,7 +51,7 @@
             android:name=".MainActivity"
             android:exported="false" />
         <activity
-            android:name=".AnimalsActivity"
+            android:name=".App_RecycleListGrid"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
